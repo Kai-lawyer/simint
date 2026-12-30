@@ -1,0 +1,12 @@
+.DS_Store
+build/
+dist/
+logs/
+*.log
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.vscode/
+.idea/
+sessions/

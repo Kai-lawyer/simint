@@ -1,0 +1,10 @@
+{
+  "comment": "Local configuration only. Do not write an API key here. Official workspace IDs are optional; this build uses the dashscope compatible domain when no WorkspaceId is set.",
+  "domain_type": "dashscope_compatible",
+  "region": "cn-beijing",
+  "asr_model": "qwen-audio-3.1-asr-flash-streaming",
+  "mt_model": "qwen-mt-flash",
+  "compatible_host": "dashscope.aliyuncs.com",
+  "asr_ws_path": "/api-ws/v1/inference",
+  "mt_http_path": "/api/v1/services/aigc/text-generation/generation"
+}

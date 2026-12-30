@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>zh-Hans</string>
+	<key>CFBundleDisplayName</key>
+	<string>凯总同传</string>
+	<key>CFBundleExecutable</key>
+	<string>SimIntMin</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.simint.app</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>凯总同传</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.0</string>
+	<key>CFBundleVersion</key>
+	<string>100</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>SimIntReleaseDate</key>
+	<string>2026-12-30</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>© 2026 Kai Zhu · 发布日期 2026-12-30</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>用于把电脑播放的声音转为双语字幕。仅在用户点开始同传后采集，不保存画面与原始录音。</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>用于把近端麦克风语音转为双语字幕。仅在用户点开始同传后采集，不保存原始录音。</string>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+</dict>
+</plist>
