@@ -51,7 +51,7 @@ macOS 上自包含的实时语音转写与双语翻译工具：同时采集**电
 
 ## 安装
 
-1. 在仓库的 **Releases** 下载 `凯总同传-1.0.0-macOS-arm64.dmg`。
+1. 在仓库的 **Releases** 下载 `SimInt-1.0.0-macOS-arm64.dmg`。
 2. 打开 DMG，把「凯总同传.app」拖进 Applications。
 3. 首次打开如被 macOS 拦截：
    - 系统设置 → 隐私与安全性 → 底部点「仍要打开」；或

@@ -25,11 +25,14 @@ cp "$ROOT/安装说明.txt" "$STAGE/安装说明.txt"
 cp "$ROOT/LICENSE" "$STAGE/LICENSE"
 cp "$ROOT/THIRD_PARTY_NOTICES.md" "$STAGE/THIRD_PARTY_NOTICES.md"
 if [ -f "$ROOT/README.md" ]; then cp "$ROOT/README.md" "$STAGE/README.md"; fi
-DMG="$DIST/凯总同传-${VERSION}-macOS-${ARCH}.dmg"
-ZIP="$DIST/凯总同传-${VERSION}-macOS-${ARCH}.zip"
+# ASCII asset names are used for GitHub Releases. The DMG volume and app name
+# remain the user-facing Chinese name.
+ASSET_BASE="SimInt-${VERSION}-macOS-${ARCH}"
+DMG="$DIST/${ASSET_BASE}.dmg"
+ZIP="$DIST/${ASSET_BASE}.zip"
 /usr/bin/hdiutil create -volname "凯总同传 $VERSION" -srcfolder "$STAGE" -ov -format UDZO "$DMG" >/dev/null
 /bin/echo "DMG $DMG"
 ditto -c -k --sequesterRsrc --keepParent "$STAGE" "$ZIP"
 /bin/echo "ZIP $ZIP"
-/usr/bin/shasum -a 256 "$DMG" "$ZIP" | tee "$DIST/SHA256SUMS.txt"
+(cd "$DIST" && /usr/bin/shasum -a 256 "$(basename "$DMG")" "$(basename "$ZIP")" | tee SHA256SUMS.txt)
 ls -lh "$DIST"
